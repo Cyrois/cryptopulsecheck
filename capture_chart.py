@@ -81,7 +81,7 @@ urls = [
 # Create screenshots directory if it doesn't exist
 # Get current date in yyyy-mm-dd format
 current_date = date.today().strftime("%Y-%m-%d")
-os.makedirs(f"./screenshots_{current_date}", exist_ok=True)
+os.makedirs(f"./screenshots/screenshots_{current_date}", exist_ok=True)
 
 # Set up Chrome options
 chrome_options = Options()
@@ -105,7 +105,7 @@ try:
         time.sleep(10)
 
         # Capture screenshot of the chart
-        chart_element.screenshot(f"./screenshots_{current_date}/{url['name']}")
+        chart_element.screenshot(f"./screenshots/screenshots_{current_date}/{url['name']}")
 
         print(f"Screenshot saved successfully in {url['name']}")
 
